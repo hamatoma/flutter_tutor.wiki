@@ -121,7 +121,7 @@ Bestimme, wieviel der ersten positiven Zahlen summiert werden müssen, damit die
 == Aufgaben ==
 
 * Wie oft muss man einen Wert beginnend mit 1 verdoppeln, bis der Wert 1000 übersteigt.
-* Wiviel Jahre braucht man mit einem Zinssatz von 3%, bis das Kapital sich verdoppelt, wenn der Zins jährlich dem Kapital zugeschlagen wird
+* Wieviel Jahre braucht man mit einem Zinssatz von 3%, bis das Kapital sich verdoppelt, wenn der Zins jährlich dem Kapital zugeschlagen wird
 Tipp: Zinsformel: kapital = (1 + zinssatz/100.0) * kapital
 
 = Die nicht abweisende Schleife (do-while-Schleife) =
