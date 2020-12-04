@@ -23,7 +23,7 @@ Das geht mit einer sogenannten Zählschleife viel eleganter:
 
 == Syntax == 
 
-* '''for''' ( ''inititialisierung'' ; ''bedingung'' ; ''fortschaltung'' ) ''schleifen-block''
+'''for''' ( ''inititialisierung'' ; ''bedingung'' ; ''fortschaltung'' ) ''schleifen-block''
 
 * Die Initialisierung wird genau einmal ausgeführt.
 * Dann wird die Bedingung geprüft
@@ -53,7 +53,7 @@ Das geht mit einer sogenannten Zählschleife viel eleganter:
 ** Jetzt ist die Bedingung nicht mehr erfüllt, die Schleife wird abgebrochen.
 ** Es wird die Anweisung nach dem Schleifenkörper ausgeführt.
 
-Wir schauen uns das nochmal an:
+Wir schauen uns das nochmal genauer an:
 
 <pre>void main() {
   var sum = 0;
@@ -81,7 +81,7 @@ Und hier nochmal mit geänderter Bedingung, damit die ersten 100 ganzen positive
 
 == Syntax == 
 
-* '''while''' ( ''bedingung'' ) ''schleifen-block''
+'''while''' ( ''bedingung'' ) ''schleifen-block''
 
 * Die Bedingung wird geprüft.
 * Ist die Bedingung erfüllt, wird der Schleifenblock ausgeführt
@@ -125,7 +125,7 @@ Ziemlich ähnlich zur while-Schleife gibt es die do-while-Schleife: Der Untersch
 
 == Syntax == 
 
-* '''do''' ''schleifen-block'' '''while''' ( ''bedingung'' ) ;
+'''do''' ''schleifen-block'' '''while''' ( ''bedingung'' ) ;
 
 * Der Schleifenblock wird ausgeführt.
 * Die Bedingung wird geprüft.
@@ -135,6 +135,7 @@ Ziemlich ähnlich zur while-Schleife gibt es die do-while-Schleife: Der Untersch
 * und so weiter
 * Ist die Bedingung nicht erfüllt, endet die Schleife: die Anweisung nach der do-while-Schleife wird ausgeführt. 
 
+== Musterlösung ==
 
 <pre>void main() {
   var sum = 0;
@@ -146,6 +147,7 @@ Ziemlich ähnlich zur while-Schleife gibt es die do-while-Schleife: Der Untersch
   print("Summe: $sum zähler: $count");
 }
 </pre>
+Es gilt die obige Erklärung der '''while'''-Schleife, nur dass die Bedingung erst nach dem Schleifenblocks geprüft wird.
 
 Hinweis: Es gibt noch eine weitere for-Schleife, die mit Containerinhalten funktioniert. Diese wird später besprochen.
 
