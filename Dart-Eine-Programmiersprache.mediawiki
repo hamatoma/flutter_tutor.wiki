@@ -94,8 +94,7 @@ Berechne, wieviel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
 
 '''Hinweis:''' Ein Anweisungsblock kann auch eine einzelne Anweisung (dann ohne Klammern) sein. 
 Viele Programmierer (und ich auch) befolgen die Konvention, immer die Klammervariante zu benutzen, auch wenn es nur eine Anweisung darin gibt.
-Grund: weniger Verwechslungsgefahr, leichte Änderbarkeit.
 
-<div></div>
+Grund: weniger Verwechslungsgefahr, leichte Änderbarkeit.
 
 Weiter gehts mit dem Kapitel [[Variable]]
