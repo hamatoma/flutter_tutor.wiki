@@ -44,6 +44,8 @@ Wir müssen also ein Leerzeichen einfügen, wenn die Zahl < 10 ist, wenn nicht d
 * oder:
 '''if''' ( ''bedingung'' ) ''wahr-block'' '''else''' ''falsch-block''
 
+<html>&nbsp;</html>
+
 Die Bedingung wird ausgewertet. Wenn diese erfüllt ist, wird der ''wahr-block'' ausgeführt.
 Ist die Bedingung nicht erfüllt und gibt es einen ''falsch-block'', wird der ''falsch-block'' ausgeführt
 
