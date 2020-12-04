@@ -39,7 +39,7 @@ Die main-Funktion haben wir ja schon kennengelernt: sie muss in jedem Dart-Progr
 * Ergebnistyp ist eine Kommazahl
 * Der Name der Funktion ist "mehrwertSteuer".
 * Es gibt einen Parameter namens nettoWert vom Typ Kommazahl.
-* Das Ergebnis der Funktion ist die Formel <code>nettoWert * 0.19;
+* Das Ergebnis der Funktion ist die Formel <code>nettoWert * 0.19</code>
 
 = Beispiel 3: die Verzinsungsfunktion: Berechnung des Kapitalwertes nach einem Jahr =
 
