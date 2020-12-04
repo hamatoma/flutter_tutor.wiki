@@ -16,5 +16,21 @@ Ich rate '''dringenst'' dazu, dieses Werkzeug zu benutzen und nicht Zeit mit eig
 = Das erste Programm =
 Für das erste Programm verwenden wir einen Browser mit der Adresse [https://dartpad.dev]. Öffne diese Adresse in einem 2.ten Fenster des Browsers, damit du diese Anleitung und das Dartpad gleichzeitig auf dem Bildschirm siehst.
 
+* klick rechts oben auf "Samples", dann den Eintrag "Hello World"
 
+Es erscheint dann links das Programm:
+<pre>void main() {
+  for (var i = 0; i < 4; i++) {
+    print('hello $i');
+  }
+}
+</pre>
+Das bitte ändern in:
+<pre>void main() {
+  print("Hi");
+}
+</pre>
+Danach auf den Button "Run" klicken. Es erscheint rechts:
+<pre>Hi
+</pre>
 
