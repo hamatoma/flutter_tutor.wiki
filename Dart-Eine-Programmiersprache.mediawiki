@@ -1,4 +1,5 @@
-= Programmersprache =
+= Programmeriersprache =
+
 Programmiersprachen sind formale (im Gegensatz zu natürlichen) Sprachen, die ein Problem beschreiben, die ein Rechner lösen soll.
 Diese werden von einem '''"Compiler"''' gelesen und in eine dem Rechner verständliche Form ("Binärcode") umgesetzt.
 
@@ -7,6 +8,7 @@ Wegen der Maschinenlesbarkeit leiten sich strikte Regeln ab, die sogenannte '''"
 eingehalten, gibt er einen Fehler aus.
 
 == Formatfreiheit ==
+
 '''Dart''' ist eine formatfreie Sprache, d.h. die Sprachelemente können beliebig auf verschiedene Zeilen verteilt werden. Im Gegensatz dazu
 sind die Einrückungen in Python Teil der Syntax.
 
