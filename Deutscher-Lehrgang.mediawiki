@@ -23,4 +23,8 @@ Wer Fragen hat, richtet diese an flutter_tutor@hamatoma.de
 * Dartkurs
 ** [[Dart-Eine Programmiersprache]]
 ** [[Variable]]
-** [[Schleifen]]
+** [[Schleife]]
+** [[Bedingte Anweisung (if und switch)]]
+** [[Funktion]]
+
+
