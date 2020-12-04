@@ -50,3 +50,6 @@ Bitte das vorige Programm ändern in (Markiere den Programmtext mit der Maus, dr
 * Das Programm beherrscht die Regel "Mal vor Plus" (auch als "Punkt vor Strich" bekannt) und kann Klammern, also 3/(32.7-33.1)
 * Ergebnis kannst du in einem Taschenrechner überprüfen.
 * Denk dran: die äußeren runden Klammer sind Teil der Syntax von print, dürfen also nicht weggelassen werden.
+
+== Aufgabe: Berechne, wieviel Sekunden ein normales Jahr (kein Schaltjahr) hat ==
+
