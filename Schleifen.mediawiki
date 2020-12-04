@@ -18,7 +18,7 @@ Das funktioniert prinzipiell, ist aber sehr langweilig, hier alle Zahlen bis 10 
 
 = Die gezählte Schleife (for-Schleife) =
 
-Das geht mit einer sogenannten Schleife viel eleganter:
+Das geht mit einer sogenannten Zählschleife viel eleganter:
 
 <pre>void main() {
   var sum = 0;
@@ -28,6 +28,7 @@ Das geht mit einer sogenannten Schleife viel eleganter:
   print("Summe: $sum");
 }
 </pre>
+
 * Die Summe bekommt den Wert 0.
 * '''for''' leitet eine Anweisung ein, die aus 3 Teilen in der Klammer und einem Rumpf zwischen '{' und '}' besteht:
 ** Die Initialisierung: <code>var count=1;</code>
