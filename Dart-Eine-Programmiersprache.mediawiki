@@ -61,6 +61,7 @@ Bitte das vorige Programm ändern in (Markiere den Programmtext mit der Maus, dr
 * Denk dran: die äußeren runden Klammer sind Teil der Syntax von print, dürfen also nicht weggelassen werden.
 
 == Aufgabe ==
+
 Berechne, wieviel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
 <pre>void main() {
   print('Tag:');
@@ -68,6 +69,7 @@ Berechne, wieviel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
   print('Jahr:');
   print(24*60*60*365);
 }
+</pre>
 * Wir können also nicht nur eine print-Anweisung geben, sondern auch mehrere hintereinander.
 * Wir geben abwechselnd einen Text und dann eine Zahl aus
 * die print-Anweisung fügt automatisch einen Zeilenwechsel ein.
