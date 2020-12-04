@@ -33,4 +33,9 @@ Das bitte ändern in:
 Danach auf den Button "Run" klicken. Es erscheint rechts:
 <pre>Hi
 </pre>
-
+Erklärung:
+* Jedes Dart-Programm muss die Definition einer Funktion main enthalten. 
+* Eine Funktion hat einen Namen, hier "main" und einen "Rumpf", der mit '{' anfängt und mit '}' aufhört.
+* Der genaue Aufbau einer Funktion wird später erklärt.
+* Im Rumpf gibt es "Anweisungen", englisch "statements".
+* Unser Rumpf hat die Anweisung <code>print("Hi");</code>, die dafür sorgt, das das, was zwischen den Klammern '(' und ')' steht, ausgegeben wird.
