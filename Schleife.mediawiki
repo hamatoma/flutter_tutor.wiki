@@ -3,6 +3,11 @@
 * [[Deutscher Lehrgang]]
 * [[Variable]]
 
+= Ausführungsumgebung =
+
+Am einfachsten kannst du die Beispiele in [https://dartpad.dev] ausführen:
+
+Programm im Tutorial markieren und kopieren (Strg-C), im DartPad einfügen (Strg-V) und auf "Run" klicken.
 
 = Aufgabe =
 
