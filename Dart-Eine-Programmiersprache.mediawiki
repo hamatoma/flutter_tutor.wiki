@@ -87,8 +87,7 @@ In der vorigen Aufgabe haben wir eine Wiederholung drin: 24*60*60 kommt 2 mal vo
 </pre>
 * Wir definieren eine '''"Variable"''', das ist nichts anderes als ein Platzhalter für einen Wert. Das geschieht mit dem Wort '''var''' und einem Namen, hier "day".
 * der Variablen namens "day" weisen wir einen Wert zu, hier das Ergebnis der Formel 24*60*60: <code>var day = 24*60*60;</code>
-* Jetzt können wir statt der Formel die Variable verwenden, das machen wir bei der Zuweisung an die 2.te Variable:
-<code>var year = day*365;</code>
+* Jetzt können wir statt der Formel die Variable verwenden, das machen wir bei der Zuweisung an die 2.te Variable: <code>var year = day*365;</code>
 * Wir können also die Variable day einfach in einer Formel verwenden. Der Compiler schaut nach, welchen Wert die Variable day hat und setzt diesen Wert in die Formel <code>day * 365</code> ein.
 * Wir dürfen Variablen auch in einem Text verwenden und zwar mit einem vorausgehenden Dollar '$'. Daher funktioniert die Anweisung <code>print('Tag: $day Jahr: $year');</code>
 
