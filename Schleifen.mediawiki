@@ -11,9 +11,9 @@ Berechne die Summe der ganzen Zahlen von 1 bis 10.
 Der erste Ansatz:
 
 <pre>void main() {
-  print(1+2+3+4+5+6+7+8+9+10;
+  print(1+2+3+4+5+6+7+8+9+10);
 }
-<pre>
+</pre>
 Das funktioniert prinzipiell, ist aber sehr langweilig, hier alle Zahlen bis 10 aufzuzählen.
 
 = Die gezählte Schleife (for-Schleife) =
