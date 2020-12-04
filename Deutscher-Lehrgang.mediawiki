@@ -22,3 +22,5 @@ Wer Fragen hat, richtet diese an flutter_tutor@hamatoma.de
 = Kurse =
 * Dartkurs
 ** [[Dart-Eine Programmiersprache]]
+** [[Variable]]
+** [[Schleifen]]
