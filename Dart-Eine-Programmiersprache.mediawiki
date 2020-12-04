@@ -47,6 +47,7 @@ Erklärung:
 }
 </pre>
 Wenn der Text nicht durch die Anführungszeichen geschützt wäre, würde der Compiler zweimal die Funktion main erkennen, was ein Fehler wäre.
+Jetzt wird auch klar, warum sowohl " als auch ' als Textbegrenzer (engl. "delimiter") verwendet werden dürfen: Kommt im Text " vor, verwenden wir ' als Textbegrenzer, kommt der Appostroph ' vor verwenden wir " als Textbegrenzer.
 
 = Ein Formelrechner =
 
@@ -55,6 +56,7 @@ Bitte das vorige Programm ändern in (Markiere den Programmtext mit der Maus, dr
   print(3.5*7+4.2*9-3/(32.7-333.1));
 }
 </pre>
+* Immer brav den Button "Run" drücken, dann wird das Programm ausgeführt.
 * Anmerkung: Zahlen werden im Englischen mit Dezimalpunkt statt Dezimalkomma geschrieben, daher steht da 3.5 statt 3,5 usw
 * Das Programm beherrscht die Regel "Mal vor Plus" (auch als "Punkt vor Strich" bekannt) und kann Klammern, also 3/(32.7-33.1)
 * Ergebnis kannst du in einem Taschenrechner überprüfen.
@@ -76,14 +78,14 @@ Berechne, wieviel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
 
 = Variablen =
 
-In der vorigen Aufgabe haben wird eine Wiederholung drin: 24*60*60 kommt 2 mal vor. Das machen wir jetzt anders: Wir merken uns das Zwischenergebnis von 24*60*60 und verwenden es zur Berechnung der Jahressekunden:
+In der vorigen Aufgabe haben wir eine Wiederholung drin: 24*60*60 kommt 2 mal vor. Das machen wir jetzt anders: Wir merken uns das Zwischenergebnis von 24*60*60 und verwenden es zur Berechnung der Jahressekunden:
 <pre>void main() {
   var day = 24*60*60;
   var year = day * 365;
   print('Tag: $day Jahr: $year');
 }
 </pre>
-* Wir definieren eine '''"Variable"''', das ist nichts anderes als ein Platzhalter für einen Wert. Das geschieht mit dem Wort var und einem Namen, hier "day".
+* Wir definieren eine '''"Variable"''', das ist nichts anderes als ein Platzhalter für einen Wert. Das geschieht mit dem Wort '''var''' und einem Namen, hier "day".
 * der Variablen namens "day" weisen wir einen Wert zu, hier das Ergebnis der Formel 24*60*60: <code>var day = 24*60*60;</code>
 * Jetzt können wir statt der Formel die Variable verwenden, das machen wir bei der Zuweisung an die 2.te Variable:
 <code>var year = day*365;</code>
