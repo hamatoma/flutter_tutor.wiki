@@ -1,7 +1,7 @@
 = Links =
 * [[Deutscher Lehrgang]]
 * [[Dart-Eine Programmiersprache]]
-* [[Schleifen]]
+* [[Schleife]]
 
 = Motivation für Variable =
 
