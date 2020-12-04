@@ -14,7 +14,8 @@ Der erste Ansatz:
   print(1+2+3+4+5+6+7+8+9+10);
 }
 </pre>
-Das funktioniert prinzipiell, ist aber sehr langweilig, hier alle Zahlen bis 10 aufzuzählen.
+Das funktioniert prinzipiell, ist aber sehr langweilig, hier alle Zahlen bis 10 aufzuzählen und wird zur Herkulesaufgabe, 
+wenn die Zahlen von 1 bis 1000 addiert werden sollen.
 
 = Die gezählte Schleife (for-Schleife) =
 
@@ -39,12 +40,14 @@ Das geht mit einer sogenannten Zählschleife viel eleganter:
 Das Programm läuft so ab:
 * Es wird die Initialisierung einmalig ausgeführt: <code>var count=1;</code>
 * Dann wird die Bedingung geprüft: trifft sie zu, wird der Schleifenrumpf ausgeführt. sum = sum + count, count hat den Wert 1, also hat sum dann den Wert 1.
-* Danach wird die Fortschaltung erledigt: <code>count++</code> ist einfach eine Abkürzung für <code>count = count + 1;<code>
+* Danach wird die Fortschaltung erledigt: <code>count++</code> ist einfach eine Abkürzung für <code>count = count + 1;</code>
 * Jetzt hat die Variable count den Wert 2.
 * Wieder wird die Bedingung geprüft: count ist kleiner als 10, also wird wieder der Schleifenrumpf ausgeführt, sum bekommt den Wert 1+2, also 3.
-* Dann wird die Bedingung geprüft: count ist immer noch kleiner als 100, also wieder Schleifenrump und Fortschaltung und so weiter.
+* Dann wird die Bedingung geprüft: count ist immer noch kleiner als 10, also wieder Schleifenrump und Fortschaltung und so weiter.
 * Erst wenn die Variable den Wert von 11 erreicht hat, wird die Bedingung count <= 10 nicht mehr erfüllt. Die Schleife hat das Ende erreicht.
+
 Wir schauen uns das nochmal an:
+
 <pre>void main() {
   var sum = 0;
   for (var count=1; count <= 10; count++){
@@ -55,7 +58,16 @@ Wir schauen uns das nochmal an:
   print("Summe: $sum");
 }
 </pre>
-Dass Schleifen sinnvoll sind, wird klar, wenn wir die Summe aller Zahlen von 1 bis 1000 berechnen wollen.
+* Man sieht, wie sich der Wert von count in jedem Schleifendurchlauf um 1 erhöht (wegen der Fortschaltung), und die Summe um diesen erhöhten Wert (wegen des Schleifenrumpfes).
 
+Und hier nochmal mit geänderter Bedingung, damit die ersten 100 ganzen positiven Zahlen summiert werden:
+<pre>void main() {
+  var sum = 0;
+  for (var count=1; count <= 100; count++){
+    sum += count;
+  }
+  print("Summe: $sum");
+}
+</pre>
 
  
