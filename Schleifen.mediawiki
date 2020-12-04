@@ -1,6 +1,8 @@
 = Links =
 
 [[Deutscher Lehrgang]]
+[[Variable]]
+
 
 = Aufgabe =
 
@@ -68,7 +70,7 @@ Und hier nochmal mit geänderter Bedingung, damit die ersten 100 ganzen positive
 }
 </pre>
 
-= Die abweisende Schleife "while" =
+= Die abweisende Schleife (while-Anweisung)
 
 == Aufgabe ==
 
@@ -102,6 +104,21 @@ Im Einzelnen passiert hier:
 * Wie oft muss man einen Wert beginnend mit 1 verdoppeln, bis der Wert 1000 übersteigt.
 * Wiviel Jahre braucht man mit einem Zinssatz von 3%, bis das Kapital sich verdoppelt, wenn der Zins jährlich dem Kapital zugeschlagen wird
 Tipp: Zinsformel: kapital = (1 + zinssatz/100.0) * kapital
+
+= Die nicht abweisende Schleife (do-while-Anweisung)
+
+Ziemlich ähnlich zur while-Schleife gibt es die do-while-Schleife: Der Unterschied ist, dass die Prüfung nach dem Schleifenrumpf stattfindet. Der Schleifenrump findet also mindestens einmal statt.
+
+<pre>void main() {
+  var sum = 0;
+  var count = 1;
+  do {
+    sum += count;
+    count++;
+  } while (sum < 100);
+  print("Summe: $sum zähler: $count");
+}
+</pre>
 
 
 
