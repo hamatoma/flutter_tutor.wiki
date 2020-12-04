@@ -40,9 +40,9 @@ Wir müssen also ein Leerzeichen einfügen, wenn die Zahl < 10 ist, wenn nicht d
 
 == Syntax == 
 
-* '''if''' ( <bedingung> ) <wahr-block>
+* '''if''' ( <nowiki><</nowiki>bedingung> ) <nowiki><</nowiki>wahr-block>
 oder:
-* '''if''' ( <bedingung> ) <wahr-block> '''else''' <falsch-block>
+* '''if''' ( <nowiki><</nowiki>bedingung> ) <nowiki><</nowiki>wahr-block> '''else''' <nowiki><</nowiki>falsch-block>
 
 Die <bedingung> wird ausgewertet. Wenn diese erfüllt ist, wird der <wahr-block> ausgeführt.
 Ist die Bedingung nicht erfüllt und gibt es einen <falsch-block>, wird der <falsch-block> ausgeführt
