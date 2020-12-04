@@ -40,12 +40,12 @@ Wir müssen also ein Leerzeichen einfügen, wenn die Zahl < 10 ist, wenn nicht d
 
 == Syntax == 
 
-* '''if''' ( <nowiki><</nowiki>bedingung> ) <nowiki><</nowiki>wahr-block>
-oder:
-* '''if''' ( <nowiki><</nowiki>bedingung> ) <nowiki><</nowiki>wahr-block> '''else''' <nowiki><</nowiki>falsch-block>
+'''if''' ( ''bedingung'' ) ''wahr-block''
+* oder:
+'''if''' ( ''bedingung'' ) ''wahr-block'' '''else''' ''falsch-block''
 
-Die <nowiki><</nowiki>bedingung> wird ausgewertet. Wenn diese erfüllt ist, wird der <wahr-block> ausgeführt.
-Ist die Bedingung nicht erfüllt und gibt es einen <nowiki><</nowiki>falsch-block>, wird der <nowiki><</nowiki>falsch-block> ausgeführt
+Die Bedingung wird ausgewertet. Wenn diese erfüllt ist, wird der ''wahr-block'' ausgeführt.
+Ist die Bedingung nicht erfüllt und gibt es einen ''falsch-block'', wird der ''falsch-block'' ausgeführt
 
 == Musterlösung ==
 
@@ -59,8 +59,8 @@ Ist die Bedingung nicht erfüllt und gibt es einen <nowiki><</nowiki>falsch-bloc
   }
 }
 </pre>
+
 * In der '''for'''-Schleife erzeugen wir die Zahlen 1 bis 12
 * Es folgt die Prüfung, ob eine einstellige Zahl vorliegt, also number kleiner als 10 ist
 * Wenn ja, wird der String " $number" ausgegeben, also ein Leerzeichen und die Zahl.
 * Wenn nein, wird die Zahl ausgegeben.
-
