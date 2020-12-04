@@ -51,5 +51,30 @@ Bitte das vorige Programm ändern in (Markiere den Programmtext mit der Maus, dr
 * Ergebnis kannst du in einem Taschenrechner überprüfen.
 * Denk dran: die äußeren runden Klammer sind Teil der Syntax von print, dürfen also nicht weggelassen werden.
 
-== Aufgabe: Berechne, wieviel Sekunden ein normales Jahr (kein Schaltjahr) hat ==
+== Aufgabe ==
+Berechne, wieviel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
+<pre>void main() {
+  print('Tag:');
+  print(24*60*60);
+  print('Jahr:');
+  print(24*60*60*365);
+}
+* Wir können also nicht nur eine print-Anweisung geben, sondern auch mehrere hintereinander.
+* Wir geben abwechselnd einen Text und dann eine Zahl aus
+* die print-Anweisung fügt automatisch einen Zeilenwechsel ein.
+
+= Variablen =
+In der vorigen Aufgabe haben wird eine Wiederholung drin: 24*60*60 kommt 2 mal vor. Das machen wir jetzt anders: Wir merken uns das Zwischenergebnis von 24*60*60 und verwenden es zur Berechnung der Jahressekunden:
+<pre>void main() {
+  var day = 24*60*60;
+  print('Tag:');
+  print(day);
+  print('Jahr:');
+  print(365*day);
+}
+</pre>
+* Wir definieren eine '''"Variable"''', das ist nichts anderes als ein Platzhalter für einen Wert. Das geschieht mit dem Wort var und einem Namen, hier "day".
+* der Variablen namens "day" weisen wir einen Wert zu, hier das Ergebnis der Formel 24*60*60: <code>var day = 24*60*60;</code>
+* Jetzt können wir statt der Formel die Variable verwenden: <code>print(day);</code>, aber auch neue Berechnungen damit anfangen: <code>print(365*day);<code>
+
 
