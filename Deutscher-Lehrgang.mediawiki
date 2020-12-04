@@ -8,18 +8,23 @@ ausgestattete Programmiersprache ist.
 Als Programmierumgebung wird '''Flutter''' benutzt, da diese das plattformunabhängige Programmieren derzeit am einfachsten erlaubt:
 
 * Es können '''native Programme''' für Linux, Windows und Mac erstellt werden
-* Es können Apps für Android und IOS erstellt werden
+* Es können Web-Apps gebaut werden, die in wichtigsten Browsern Firefox, Chrome und Safari laufen
+* Es können native Apps für Android und IOS erstellt werden
 
 Als Entwicklungsumgebung wird Googles '''AndroidStudio''' erklärt, da dieses ein hochproduktives, modernes, für Dart und Flutter optimal
 ausgelegtes Werkzeug ist.
 
+Alle benutzten Hilfsmittel sind Open Source und kostenfrei erhältlich.
+
 = Empfohlene Vorgehensweise =
-* Alle Kurse der Reihe nach abarbeiten: Wenn schon Kenntnisse vorhanden sind, reicht ein Überfliegen des Textes
+
+* Die Kurse der Reihe nach abarbeiten: Wenn schon Kenntnisse vorhanden sind, reicht ein Überfliegen des Textes
 * Es wird nur sehr wenig vorausgesetzt, es sollten also alle relevanten Aspekte in den Kursen angesprochen/erklärt werden. Wenn nicht, bitte an flutter_tutor@hamatoma.de melden
 
 Wer Fragen hat, richtet diese an flutter_tutor@hamatoma.de
 
 = Kurse =
+
 * Dartkurs
 ** [[Dart-Eine Programmiersprache]]
 ** [[Variable]]
