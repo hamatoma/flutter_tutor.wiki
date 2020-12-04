@@ -15,4 +15,4 @@ ausgelegtes Werkzeug ist.
 
 = Kurse =
 * Dartkurs
-** Erste Schritte
+** [Dart-Eine Programmiersprache]
