@@ -96,4 +96,6 @@ Berechne, wieviel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
 Viele Programmierer (und ich auch) befolgen die Konvention, immer die Klammervariante zu benutzen, auch wenn es nur eine Anweisung darin gibt.
 Grund: weniger Verwechslungsgefahr, leichte Änderbarkeit.
 
+<div></div>
+
 Weiter gehts mit dem Kapitel [[Variable]]
