@@ -82,4 +82,14 @@ Berechne, wieviel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
 * Wir geben abwechselnd einen Text und dann eine Zahl aus
 * die print-Anweisung fügt automatisch einen Zeilenwechsel ein.
 
-Weiter gehts mit [[Variable]]
+= Anweisungsblock =
+
+== Syntax ==
+
+{ ''anweisung1'' ''anweisung2'' ... }
+
+* Ein Anweisungsblock ist also eine Folge von Anweisungen, umrahmt von geschweiften Klammern.
+* Hinweis: die Funktion main hat einen Anweisungsblock
+* Hinweis: Ein Anweisungsblock kann auch eine einzelne Anweisung (dann ohne Klammern) sein. Viele Programmierer (und ich auch) befolgen die Konvention, immer die Klammervariante zu benutzen, auch wenn es nur eine Anweisung darin gibt. Grund: weniger Verwechslungsgefahr.
+
+Weiter gehts mit dem Kapitel [[Variable]]
