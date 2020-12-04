@@ -90,7 +90,9 @@ Bestimme, wieviel der ersten positiven Zahlen summiert werden müssen, damit die
 * Es wird die Bedingung geprüft: trifft diese zu, wird der Schleifenrumpf ausgeführt.
 * Wieder wird die Bedingung geprüft und so weiter.
 * Wenn die Bedingung nicht zutrifft, bricht die Schleife ab.
+
 Im Einzelnen passiert hier:
+
 * sum hat den Wert 0, count den Wert 1.
 * Bedingung ist erfüllt, da sum (mit Wert 0) kleiner als 100
 * Der Rumpf wird ausgeführt, sum bekommt den Wert 1, count den Wert 2
@@ -105,7 +107,7 @@ Im Einzelnen passiert hier:
 * Wiviel Jahre braucht man mit einem Zinssatz von 3%, bis das Kapital sich verdoppelt, wenn der Zins jährlich dem Kapital zugeschlagen wird
 Tipp: Zinsformel: kapital = (1 + zinssatz/100.0) * kapital
 
-= Die nicht abweisende Schleife (do-while-Anweisung)
+= Die nicht abweisende Schleife (do-while-Schleife) =
 
 Ziemlich ähnlich zur while-Schleife gibt es die do-while-Schleife: Der Unterschied ist, dass die Prüfung nach dem Schleifenrumpf stattfindet. Der Schleifenrump findet also mindestens einmal statt.
 
