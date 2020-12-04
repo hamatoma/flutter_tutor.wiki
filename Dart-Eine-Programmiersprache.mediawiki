@@ -142,6 +142,6 @@ Dart kennt unter anderem folgende Datentypen:
 * Wenn der Typ nicht erkannt werden kann, dann darf nicht "var" bei der Definition der Variablen verwendet werden, sondern der Datentyp: <code>String text2;</code>
 
 '''Hinweis:''' Es ist also ein Unterschied, ob <code>var number = 3;</code> oder <code>var number = 3.0;</code> dasteht.
-Im ersten Fall wird eine Variable mit Datentyp "int", im zweiten Fall mit Datentyp float vereinbart.
+Im ersten Fall wird eine Variable mit Datentyp "int", im zweiten Fall mit Datentyp double vereinbart.
 
 
