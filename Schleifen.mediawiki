@@ -70,7 +70,7 @@ Und hier nochmal mit geänderter Bedingung, damit die ersten 100 ganzen positive
 }
 </pre>
 
-= Die abweisende Schleife (while-Anweisung)
+= Die abweisende Schleife (while-Schleife) =
 
 == Aufgabe ==
 
