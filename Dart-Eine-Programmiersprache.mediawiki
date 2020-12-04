@@ -39,7 +39,14 @@ Erklärung:
 * Der genaue Aufbau einer Funktion wird später erklärt.
 * Im Rumpf gibt es "Anweisungen", englisch "statements".
 * Unser Rumpf hat die Anweisung <code>print("Hi");</code>, die dafür sorgt, das das, was zwischen den Klammern '(' und ')' steht, ausgegeben wird.
-
+* Der Compiler muss Programmcode von Texten unterscheiden können: Texte werden in Anführungszeichen gesetzt, entweder Gänsefüßchen " oder Apostrophe '
+* <code>print("Hi");</code> heißt also: gib den Text "Hi" aus. Wie du siehst, erscheinen die Anführungszeichen nicht in der Ausgabe, sie dienen ja nur dem Compiler als Hinweis, dass "Hi" ein Text ist.
+* Warum sind die Anführungszeichen nötig: Du willst ein komplettes Dartprogramm ausgeben, das kann dann so aussehen:
+<pre>void main() {
+ print("void main { print('Hallo'); }"); 
+}
+</pre>
+Wenn der Text nicht durch die Anführungszeichen geschützt wäre, würde der Compiler zweimal die Funktion main erkennen, was ein Fehler wäre.
 = Ein Formelrechner =
 Bitte das vorige Programm ändern in (Markiere den Programmtext mit der Maus, drücke Strg-C (für "copy"), und füge es im Dartpad ein mit Strg-V):
 <pre>void main() {
@@ -64,17 +71,18 @@ Berechne, wieviel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
 * die print-Anweisung fügt automatisch einen Zeilenwechsel ein.
 
 = Variablen =
+
 In der vorigen Aufgabe haben wird eine Wiederholung drin: 24*60*60 kommt 2 mal vor. Das machen wir jetzt anders: Wir merken uns das Zwischenergebnis von 24*60*60 und verwenden es zur Berechnung der Jahressekunden:
 <pre>void main() {
   var day = 24*60*60;
-  print('Tag:');
-  print(day);
-  print('Jahr:');
-  print(365*day);
+  var year = day * 365;
+  print('Tag: $day Jahr: $year');
 }
 </pre>
 * Wir definieren eine '''"Variable"''', das ist nichts anderes als ein Platzhalter für einen Wert. Das geschieht mit dem Wort var und einem Namen, hier "day".
 * der Variablen namens "day" weisen wir einen Wert zu, hier das Ergebnis der Formel 24*60*60: <code>var day = 24*60*60;</code>
-* Jetzt können wir statt der Formel die Variable verwenden: <code>print(day);</code>, aber auch neue Berechnungen damit anfangen: <code>print(365*day);<code>
-
+* Jetzt können wir statt der Formel die Variable verwenden, das machen wir bei der Zuweisung an die 2.te Variable:
+<code>var year = day*365;</code>
+* Wir können also die Variable day einfach in einer Formel verwenden. Der Compiler schaut nach, welchen Wert die Variable day hat und setzt diesen Wert in die Formel <code>day * 365</code> ein.
+* Wir dürfen Variablen auch in einem Text verwenden und zwar mit einem vorausgehenden Dollar '$'. Daher funktioniert die Anweisung <code>print('Tag: $day Jahr: $year');</code>
 
