@@ -89,7 +89,11 @@ Berechne, wieviel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
 { ''anweisung1'' ''anweisung2'' ... }
 
 * Ein Anweisungsblock ist also eine Folge von Anweisungen, umrahmt von geschweiften Klammern.
-* Hinweis: die Funktion main hat einen Anweisungsblock
-* Hinweis: Ein Anweisungsblock kann auch eine einzelne Anweisung (dann ohne Klammern) sein. Viele Programmierer (und ich auch) befolgen die Konvention, immer die Klammervariante zu benutzen, auch wenn es nur eine Anweisung darin gibt. Grund: weniger Verwechslungsgefahr.
+* Die Anweisungen eines Anwendungsblocks werden in der Reihenfolge abgearbeitet, in der sie notiert sind.
+* '''Hinweis:''' die Funktion main hat einen Anweisungsblock
+
+'''Hinweis:''' Ein Anweisungsblock kann auch eine einzelne Anweisung (dann ohne Klammern) sein. 
+Viele Programmierer (und ich auch) befolgen die Konvention, immer die Klammervariante zu benutzen, auch wenn es nur eine Anweisung darin gibt.
+Grund: weniger Verwechslungsgefahr, leichte Änderbarkeit
 
 Weiter gehts mit dem Kapitel [[Variable]]
