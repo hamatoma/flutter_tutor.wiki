@@ -47,7 +47,9 @@ Erklärung:
 }
 </pre>
 Wenn der Text nicht durch die Anführungszeichen geschützt wäre, würde der Compiler zweimal die Funktion main erkennen, was ein Fehler wäre.
+
 = Ein Formelrechner =
+
 Bitte das vorige Programm ändern in (Markiere den Programmtext mit der Maus, drücke Strg-C (für "copy"), und füge es im Dartpad ein mit Strg-V):
 <pre>void main() {
   print(3.5*7+4.2*9-3/(32.7-333.1));
