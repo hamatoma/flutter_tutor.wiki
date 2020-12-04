@@ -1,7 +1,7 @@
 = Links =
 
-[[Deutscher Lehrgang]]
-[[Variable]]
+* [[Deutscher Lehrgang]]
+* [[Variable]]
 
 
 = Aufgabe =
