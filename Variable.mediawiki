@@ -1,11 +1,6 @@
-= Links =
-* [[Deutscher Lehrgang]]
-* [[Dart-Eine Programmiersprache]]
-* [[Schleife]]
-
 = Motivation für Variable =
 
-In der vorigen Aufgabe [[Dart-Eine Programmiersprache]] haben wir eine Wiederholung drin: 24*60*60 kommt 2 mal vor. Das machen wir jetzt anders: Wir merken uns das Zwischenergebnis von 24*60*60 und verwenden es zur Berechnung der Jahressekunden:
+In der vorigen Aufgabe [[Dart-Eine-Programmiersprache#ein-formelrechner]] haben wir eine Wiederholung drin: 24*60*60 kommt 2 mal vor. Das machen wir jetzt anders: Wir merken uns das Zwischenergebnis von 24*60*60 und verwenden es zur Berechnung der Jahressekunden:
 <pre>void main() {
   var day = 24*60*60;
   var year = day * 365;
@@ -69,4 +64,4 @@ Dart kennt unter anderem folgende Datentypen:
 '''Hinweis:''' Es ist also ein Unterschied, ob <code>var number = 3;</code> oder <code>var number = 3.0;</code> dasteht.
 Im ersten Fall wird eine Variable mit Datentyp "int", im zweiten Fall mit Datentyp double vereinbart.
 
-
+Weiter geht es mit Kapitel [[Schleife]].
