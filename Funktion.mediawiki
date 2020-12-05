@@ -15,10 +15,9 @@ Eine Grundregel der Programmierung lautet: sowenig komplex wie möglich: Teile d
 '''Lesbarkeit''': wird der Name der Funktion gut gewählt, sieht man auf den ersten Blick, was ein Programm leistet:
 
 '''Beispiel:'''
-* schlecht lesbar, ohne Funktion: v = 1.4*1.4*1.4*4.0/3
-* gut lesbar, mit Funktion: double kugelvolumen(double radius) => radius*radius*radius*4.0/3; volumen = kugelVolumen(1.4)
-Obwohl die 2.te Variante mehr Platz braucht, ist sie auf einen Blick erfassbar, die erste dagegen nicht
-
+* schlecht lesbar, ohne Funktion: v = 1.4*1.4*1.4*4.0/3*3.14
+* gut lesbar, mit Funktion: double kugelvolumen(double radius) => radius*radius*radius*4.0/3*3.14; volumen = kugelVolumen(1.4)
+Obwohl die 2.te Variante mehr Platz braucht, ist sie auf einen Blick erfassbar, die erste dagegen nicht unbedingt.
 
 == Beispiel zur Problemzerlegung ==
 
