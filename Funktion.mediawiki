@@ -8,17 +8,79 @@
 
 = Motivation =
 
-Eine Grundregel der Programmierung lautet: sowenig komplex wie möglich: Teile die zu lösende Aufgabe in Teilschritte, so dass jeder Teilschritt übersichtlich wird.
+Eine Grundregel der Programmierung lautet: sowenig komplex wie möglich: Teile die zu lösende Aufgabe in Teilschritte, so dass jeder Teilschritt übersichtlich wird. Eine Möglichkeit zur Zerlegung bietet eine Funktion.
 
-Eine Möglichkeit zur Zerlegung bietet eine Funktion.
+'''Wiederverwendbarkeit''': Ist ein Teilproblem mal gelöst, kann es oft in anderem Zusammenhang wieder benutzt werden. Das spart Zeit.
 
-= Syntax =
+'''Lesbarkeit''': wird der Name der Funktion gut gewählt, sieht man auf den ersten Blick, was ein Programm leistet:
 
-''ergebnistyp'' ''name'' ( ''parameter-liste'' ) ''funktions-rumpf''
-* oder
-''ergebnistyp'' ''name'' ( ''parameter-liste'' ) => ''funktions-ergebnis'' ;
+'''Beispiel:'''
+* schlecht lesbar, ohne Funktion: v = 1.4*1.4*1.4*4.0/3
+* gut lesbar, mit Funktion: double kugelvolumen(double radius) => radius*radius*radius*4.0/3; volumen = kugelVolumen(1.4)
+Obwohl die 2.te Variante mehr Platz braucht, ist sie auf einen Blick erfassbar, die erste dagegen nicht
+
+
+== Beispiel zur Problemzerlegung ==
+
+Es soll ein Programm erstellt werden, das die Reichweite von Elektorautos für bestimmte Strecken errechnet.
+
+Physikalische Grundlagen:
+
+* Rollreibung entzieht Energie. Diese ist näherungsweise nur von der zurückgelegten Strecke abhängig
+* Bergauffahrten entziehen Energie: Diese ist näherungsweise nur von der Summe der Höhenmeter der Bergaufstrecken abhängig
+* Bergabfahrten gewinnen Energie (Rekuperation): Diese ist näherungsweise von der Summe der Höhenmeter der Bergabfahrten und einem Effizienzfaktor abhängig
+
+Aufgabe: Wieviel Energie braucht ein Auto von München nach Venedig
+
+* Erstellung einer Funktion, die die Energie der Rollreibung in Abhängigkeit von der Entfernung berechnet
+* Erstellung einer Funktion, die die Energie einer Bergauffahrt in Abhängigkeit von den Höhenmetern berechnet
+* Erstellung einer Funktion, die die Energie einer Bergabfahrt in Abhängigkeit von den Höhenmetern berechnet
+* Ermitteln der Teilstrecken von München nach Venedig, jeweils mit Entfernung, Höhenmetern bergauf und bergab
+* Anwenden der 3 obigen Funktionen für jede Teilstrecke
+
+= Minifunktionen =
+
+Minifunktionen enthalten im Funktionsrumpf nur genau eine Formel.
+
+== Syntax ==
+''ergebnistyp'' ''name'' ( ''parameter-liste'' ) => ''ergebnis-formel'' ;
 
 * Die Parameterliste ist entweder leer oder eine Aufzählung von Parametern: ''parameter-typ'' ''parameter-name''
+
+== Aufgabe ==
+
+Gib eine Liste aus, in der Durchmesser, Oberfläche und Volumen einer Kugel für 0.1, 1, 10, 100 und 1000 mm gegenübergestellt werden.
+
+== Musterlösung ==
+<pre>void main() {
+  var pi = 3.14159265;
+  double oberflaeche(double radius) => radius*radius*4*pi;
+  double volumen(double radius) => radius*radius*radius*4/3*pi;
+  print("Durchmesser: Fläche: Volumen:");
+  for (var durchmesser=0.1; durchmesser<=1000; durchmesser*=10){
+     var flaeche = oberflaeche(durchmesser/2);
+     var vol = volumen(durchmesser/2);
+     print("$durchmesser $flaeche $vol");
+  }
+}
+</pre>
+* Definition von zwei Minifunktionen, jeweils mit Ergebnistyp double (Gleitpunktzahl) und einem Parameter "radius" mit Typ double.
+* Ausgabe der Überschrift der Tabelle: <code>print("Durchmesser: Fläche: Volumen:");</code>
+* Erzeugen der gewünschten Durchmesser mit einer gezählten Schleife. Besonderheit: die Fortschaltung ist hier eine Multiplikation mit 10: <code>durchmesser *= 10</code>. Das ist die Kurzschreibweise für <code>durchmesser = durchmesser * 1000</code>
+* Berechnen der Zwischenergebnisse <code>flaeche</code> und <code>vol</code>: Die Variablen dürfen nicht die gleichen Namen wie die Funktionen haben, wenn doch kommt es zu einer Fehlermeldung. Jeder Name darf nur einmal vergeben werden (den "Namensraum" vergessen wir hier mal, kommt später).
+* 
+== Aufgaben ==
+* Zinseszinsrechnung: gib für die Jahre 1 bis 10 aus, wie sich das Kapital entwickelt, wenn der Zinssatz 3% beträgt. Zinsformel für ein Jahr: <code>kapital2 = kapital*(1 + zinssatz/100.0)</code>
+* Wie lange braucht es, bis das Jahr bei 3% sich verdoppelt.
+
+= Allgemeine Funktionen =
+
+Im Gegensatz zur Minifunktion hat die allgemeine Funktion einen Anweisungsblock mit beliebig vielen Anweisungen.
+
+== Syntax ==
+''ergebnistyp'' ''name'' ( ''parameter-liste'' ) ''anweisungs-block'''
+
+* Die Parameterliste ist entweder leer oder eine Aufzählung von Parametern, getrennt mit Komma: ''parameter-typ'' ''parameter-name''
 
 = Beispiel 1: die main-Funktion =
 
@@ -32,20 +94,3 @@ Die main-Funktion haben wir ja schon kennengelernt: sie muss in jedem Dart-Progr
 * '''void''' ist ein besonderer Typ, der nur als Funktionsergebnis vorkommen kann.
 * Die Parameterliste ist leer.
 
-= Beispiel 2: die Steuerfunktion: Berechnung der Mehrwertsteuer =
-
-<pre>double mehrwertSteuer(double nettoWert) => nettoWert * 0.19;
-</pre>
-* Ergebnistyp ist eine Kommazahl
-* Der Name der Funktion ist "mehrwertSteuer".
-* Es gibt einen Parameter namens nettoWert vom Typ Kommazahl.
-* Das Ergebnis der Funktion ist die Formel <code>nettoWert * 0.19</code>
-
-= Beispiel 3: die Verzinsungsfunktion: Berechnung des Kapitalwertes nach einem Jahr =
-
-<pre>double verzinsung(double kaptital, double zinsfuss) => kapital * (1 + zinsfuss / 100.0);
-</pre>
-* Ergebnistyp ist eine Kommazahl
-* Der Name der Funktion ist "verzinsung".
-* Es gibt 2 Parameter namens kapital und zinsfuss, beide vom Typ Kommazahl.
-* Das Ergebnis der Funktion ist die Zinsformel <code>kapital * (1 + zinsfuss / 100.0)</code>
