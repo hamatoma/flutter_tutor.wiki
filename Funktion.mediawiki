@@ -1,11 +1,3 @@
-= Links =
-
-** [[Dart-Eine Programmiersprache]]
-** [[Variable]]
-** [[Schleife]]
-** [[Bedingte Anweisung (if und switch)]]
-** [[Funktion]]
-
 = Motivation =
 
 Eine Grundregel der Programmierung lautet: sowenig komplex wie möglich: Teile die zu lösende Aufgabe in Teilschritte, so dass jeder Teilschritt übersichtlich wird. Eine Möglichkeit zur Zerlegung bietet eine Funktion.
