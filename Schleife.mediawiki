@@ -1,8 +1,3 @@
-= Links =
-
-* [[Deutscher Lehrgang]]
-* [[Variable]]
-
 = Ausführungsumgebung =
 
 Am einfachsten kannst du die Beispiele in [https://dartpad.dev] ausführen:
@@ -156,3 +151,4 @@ Es gilt die obige Erklärung der '''while'''-Schleife, nur dass die Bedingung er
 
 Hinweis: Es gibt noch eine weitere for-Schleife, die mit Containerinhalten funktioniert. Diese wird später besprochen.
 
+Weiter geht es mit Kapitel [[Bedingte Anweisung (if und switch)]].
